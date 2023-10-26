@@ -1,1 +1,1 @@
-_via the [FPV Bible]._
+_via the [FPV Bible](https://github.com/lacymorrow/fpv-bible)._
