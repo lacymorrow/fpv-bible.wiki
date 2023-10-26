@@ -9,7 +9,7 @@
  - Flight Controller + Software
  - Receiver (RX)
 
-##### You shoulds be able to hover and fly line of site at this point. To Add First-Person-View you will need
+** You shoulds be able to hover and fly line of site at this point. To Add First-Person-View you will need **
 
  - Camera
  - Video Transmitter (VTX)
